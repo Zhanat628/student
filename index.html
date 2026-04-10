@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Студенттер порталы</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    margin: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+.page { display: none; padding: 20px; }
+.active { display: block; animation: fade 0.5s; }
+
+@keyframes fade {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+.hero {
+    text-align: center;
+    margin-top: 60px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.btn {
+    background: #00ffcc;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover { transform: scale(1.1); }
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 15px;
+}
+
+.badge {
+    background: #00ffcc;
+    color: black;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+}
+
+.msg {
+    display: inline-block;
+    margin-top: 10px;
+    background: #25D366;
+    padding: 8px 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+}
+</style>
+
+<script>
+function showPage(id){
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</head>
+<body>
+
+<header>
+<h1>🎓 Студенттер порталы</h1>
+<nav>
+<a onclick="showPage('home')">Басты бет</a>
+<a onclick="showPage('uni')">Университет</a>
+<a onclick="showPage('college')">Колледж</a>
+<a onclick="showPage('register')">Тіркелу</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<div id="home" class="page active">
+<div class="hero">
+<h1>Студенттік жұмыстар платформасы</h1>
+<p>Жұмысты алу үшін автордан рұқсат сұрау қажет</p>
+<div class="btn" onclick="showPage('uni')">Көру</div>
+</div>
+</div>
+
+<!-- UNI -->
+<div id="uni" class="page">
+<h2>🏫 Университет студенттері</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c">
+<div class="card-body">
+<h3>Аружан Сейіт</h3>
+<span class="badge">5000 тг</span>
+<p>Landing Page дизайн жобасы</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<div class="card-body">
+<h3>Ермек Талғат</h3>
+<span class="badge">Тегін</span>
+<p>CSS анимация сайт</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1508780709619-79562169bc64">
+<div class="card-body">
+<h3>Мадина Есбол</h3>
+<span class="badge">3000 тг</span>
+<p>Portfolio website</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<div class="card-body">
+<h3>Нұрсұлтан Бек</h3>
+<span class="badge">Тегін</span>
+<p>JavaScript calculator</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- COLLEGE -->
+<div id="college" class="page">
+<h2>🏫 Колледж студенттері</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<div class="card-body">
+<h3>Айша Болат</h3>
+<span class="badge">Тегін</span>
+<p>HTML бет жасау</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644">
+<div class="card-body">
+<h3>Данияр Серік</h3>
+<span class="badge">2000 тг</span>
+<p>Web дизайн макет</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c">
+<div class="card-body">
+<h3>Руслан Төлеу</h3>
+<span class="badge">1500 тг</span>
+<p>Login page design</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+<div class="card-body">
+<h3>Мөлдір Қанат</h3>
+<span class="badge">Тегін</span>
+<p>Simple website layout</p>
+<a class="msg" href="https://wa.me/77000000000">Авторға жазу</a>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- REGISTER -->
+<div id="register" class="page">
+<h2 style="text-align:center;">Тіркелу</h2>
+
+<div style="max-width:300px;margin:auto;">
+<input placeholder="Аты-жөні" style="width:100%;padding:10px;margin:8px;">
+<input placeholder="Телефон" style="width:100%;padding:10px;margin:8px;">
+<input placeholder="Университет" style="width:100%;padding:10px;margin:8px;">
+<button style="width:100%;padding:10px;background:#00ffcc;border:none;">Тіркелу</button>
+</div>
+
+</div>
+
+</body>
+</html>
